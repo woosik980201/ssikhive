@@ -3,7 +3,7 @@
 // 레퍼런스는 SENSORY ARCHIVE에서 직접 디깅해 기록한 SA-001…이다.
 // 글·이미지·링크는 여기 복사하지 않고 14장의 archiveData.js를 그대로 가져와 쓴다.
 // 그래서 SA 기록을 고치면 Archive 목록, Stage 무대, 상세 보기가 한꺼번에 바뀐다.
-import archiveEntries from "../../14/archive/archiveData";
+import archiveEntries from "../../archive/archiveData";
 
 // 이미지 권리 상태. 화면에는 label을 그대로 보여 준다.
 export const rights = {

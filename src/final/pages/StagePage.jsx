@@ -3,8 +3,8 @@ import ThemeContext from "../context/ThemeContext";
 import FilterChips from "../components/common/FilterChips";
 import DetailModal from "../components/common/DetailModal";
 // 14장에서 만든 SENSORY ARCHIVE 무대를 고치지 않고 그대로 가져와 쓴다
-import CollageStage from "../../14/archive/CollageStage";
-import "../../14/archive/ArchivePage.css";
+import CollageStage from "../../archive/CollageStage";
+import "../../archive/ArchivePage.css";
 
 // 페이지 2: Stage — 레퍼런스가 놓인 무대.
 // Archive에서 Dive in으로 고른 기록만 무대에 올린다: "고르고(Archive) → 걸어 들어가 본다(Stage)".
